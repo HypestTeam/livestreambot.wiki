@@ -49,7 +49,6 @@ url      | The stream URL of the streamer.
 So, for example if we wanted to list the streams from *Super Smash Bros.* then we'd have the following configuration:
 
 ```json
-"games": [ "Super Smash Bros." ],
 "format": {
     "Super Smash Bros.": "[{name}]({url}) -- {viewers} viewers"
 }
